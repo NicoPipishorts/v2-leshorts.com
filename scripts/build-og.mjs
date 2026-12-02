@@ -1,5 +1,5 @@
 // Builds public/og-image.png (1200×630) in the "Crête" design: the home header's contour lines, the logo, the
-// hero pitch. It loads the site's own style.css, brand.js and topo.js, so the card
+// hero headline and lede. It loads the site's own style.css, brand.js and topo.js, so the card
 // follows the site when those change. Rendered by headless Chrome.
 // Run: node scripts/build-og.mjs [out.png]
 import { execFileSync } from "node:child_process";
@@ -26,7 +26,9 @@ const html = `<!doctype html><html lang="fr"><head><meta charset="utf-8">
 	.url { color: var(--on-night-soft); font-size: 15px; }
 	.pitch { align-self: center; }
 	.badge { font-size: 13px; }
-	h1 { font-size: 60px; margin-top: 26px; max-width: 14ch; }
+	h1 { font-size: 64px; margin-top: 26px; }
+	h1 .o { display: block; }
+	.lede { font-size: 22px; margin-top: 18px; }
 	.svcs { grid-column: 1 / -1; display: flex; gap: 12px; white-space: nowrap; padding-top: 22px; border-top: 1px solid var(--night-line); color: var(--on-night-soft); font-size: 13px; }
 	.svcs b { color: var(--sail); font-weight: 500; }
 </style></head><body>
@@ -35,7 +37,8 @@ const html = `<!doctype html><html lang="fr"><head><meta charset="utf-8">
 		<div class="top"><span class="brand" data-logo><span>Nicolas Pisar</span></span><span class="mono url">nicolaspisar.com</span></div>
 		<div class="pitch">
 			<p class="badge mono"><span>Freelance · Isère, Lyon, Grenoble &amp; à distance</span></p>
-			<h1>Sites, applications et logiciels <span class="o">sur mesure</span> pour votre activité.</h1>
+			<h1>Celui qui vous écoute <span class="o">est celui qui code.</span></h1>
+			<p class="lede">Sites, applications et logiciels sur mesure pour votre activité.</p>
 		</div>
 		<p class="svcs mono">Sites internet <b>·</b> Applis iOS &amp; Android <b>·</b> CRM &amp; back-office <b>·</b> Logiciels SaaS <b>·</b> Hébergement &amp; maintenance</p>
 	</div>
