@@ -1,3 +1,4 @@
+// Not loaded by the site any more (it uses site.css/site.js/trace.js): kept as an input of scripts/build-cv, build-og and build-cards.
 // Contour lines (like a topo map). Deterministic, no library.
 // data-topo="<seed>": a small terrain for a dark section (1200×800 box).
 // data-topo="hero": the page header. Every page has its own terrain (seeded by the page) but the same number of

@@ -1,12 +1,12 @@
-// Builds the site that Vercel serves: the static "Crête" pages in redesign/ plus the files in public/
-// (CVs, favicon, OG image, robots, sitemap), copied into dist/. No bundler: the pages are plain HTML/CSS/JS.
-// At build time it fills in the Turnstile site key (VITE_TURNSTILE_SITE_KEY, as for the former React site)
-// and adds Vercel Web Analytics. Project pages are pre-rendered (scripts/prerender.mjs) to dist/portfolio/<slug>.html,
-// and sitemap.xml lists every page. Run: node scripts/build-site.mjs
+// Builds the site that Vercel serves: every page pre-rendered by scripts/prerender.mjs (redesign/index.html as the
+// shell, site.js for the content), the files in redesign/ and public/ (CVs, favicon, OG image, robots), and a
+// sitemap.xml listing every page. No bundler: the pages are plain HTML/CSS/JS. At build time it fills in the
+// Turnstile site key (VITE_TURNSTILE_SITE_KEY, as for the former React site) and adds Vercel Web Analytics.
+// Run: node scripts/build-site.mjs
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { loadProjects, renderProject, SITE } from "./prerender.mjs";
+import { loadSite, renderPage, routes, SITE } from "./prerender.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "dist");
@@ -14,16 +14,16 @@ const OUT = path.join(ROOT, "dist");
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.cpSync(path.join(ROOT, "public"), OUT, { recursive: true });
 fs.cpSync(path.join(ROOT, "redesign"), OUT, { recursive: true });
+// build inputs for the CV and share images (scripts/build-cv, build-og, build-cards), not part of the site
+for (const f of ["brand.js", "topo.js", "style.css", "img"]) fs.rmSync(path.join(OUT, f), { recursive: true, force: true });
 
-// Case studies: one static page each; the template itself isn't served.
-const data = loadProjects();
-fs.mkdirSync(path.join(OUT, "portfolio"));
-for (const { slug } of data.PROJECTS) fs.writeFileSync(path.join(OUT, "portfolio", `${slug}.html`), renderProject(slug, data));
-fs.rmSync(path.join(OUT, "project.html"));
-
-// Every top-level page (cleanUrls: about.html is /about) and every project.
-const pages = fs.readdirSync(OUT).filter((f) => f.endsWith(".html")).map((f) => (f === "index.html" ? "/" : `/${f.slice(0, -5)}`));
-const urls = [...pages, ...data.PROJECTS.map((p) => data.projectUrl(p.slug))];
+// One file per URL (cleanUrls: about.html is /about, portfolio/kaast.html is /portfolio/kaast).
+const site = loadSite(), urls = routes(site);
+for (const url of urls) {
+	const file = path.join(OUT, url === "/" ? "index.html" : `${url}.html`);
+	fs.mkdirSync(path.dirname(file), { recursive: true });
+	fs.writeFileSync(file, renderPage(url, site));
+}
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join("\n")}
@@ -41,4 +41,4 @@ for (const file of fs.readdirSync(OUT, { recursive: true }).filter((f) => f.ends
 	html = html.replace("</head>", `${analytics}\n</head>`);
 	fs.writeFileSync(p, html);
 }
-console.log("[build-site] wrote", path.relative(ROOT, OUT));
+console.log("[build-site] wrote", path.relative(ROOT, OUT), `(${urls.length} pages)`);
