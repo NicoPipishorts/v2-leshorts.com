@@ -934,6 +934,11 @@ window.DARK_SHOTS = new Set(["ab2c-clients-dark", "asba-m-custom", "asba-m-kits"
 
 // Gallery captions for the project page's lightbox: shot name → [title, description].
 window.CAPTIONS = {
+	"comptoria-quote": ["Le devis", "Machine, édition et options à gauche ; prix d’achat, prix de vente et marge recalculés à droite à chaque choix (données fictives)."],
+	"comptoria-devis": ["Les devis", "Tous les devis de l’équipe avec leur client, leur machine, leur statut et leur prix, filtrés du brouillon à l’accepté."],
+	"comptoria-proposition": ["La proposition commerciale", "Le devis devient une offre aux couleurs du concessionnaire, prête à imprimer ou à enregistrer en PDF."],
+	"comptoria-remises": ["Les remises à valider", "Quand un commercial dépasse ses plafonds, le responsable lit son motif et accorde ou refuse en un clic."],
+	"comptoria-leads": ["Les prospects", "Les entreprises suivies, la prochaine étape de chacune et les relances du jour en tête de liste (données fictives)."],
 	"kaast-player": ["Le lecteur vidéo", "Le lecteur de Kaast avec ses panneaux description et langue, ouverts sans quitter la vidéo."],
 	"comacademy-backoffice": ["Tableau de bord", "Le back office résume le catalogue (questions, dico, citations, vidéos) et les derniers inscrits, ici avec des comptes fictifs."],
 	"comacademy-parcours": ["Parcours", "Les stocks de contenus qui alimentent les semaines du parcours, et le pool qui bloquera la prochaine."],
