@@ -3,6 +3,9 @@ window.PROJECTS = [
 	{ slug: "horizon-planning", name: "Horizon Planning", cat: "app", kind: "Logiciel SaaS", year: "2026", img: "horizon-week", featured: true,
 		line: "Le planning hebdo des équipes du BTP, sorti du tableur d'une entreprise savoyarde et devenu un SaaS.",
 		tags: ["React", "Express", "PostgreSQL", "OVH"], link: "horizonplanning.fr" },
+	{ slug: "comptoria", name: "Comptoria", cat: "app", kind: "Logiciel SaaS", year: "2026", img: "comptoria-dashboard", featured: true,
+		line: "Le logiciel commercial des vendeurs et loueurs de matériel TP : prospects, devis à la marge près, remises sous contrôle.",
+		tags: ["TanStack Start", "PostgreSQL", "Coolify"] },
 	{ slug: "ab2c", name: "AB2C", cat: "site", kind: "Site & CRM", year: "2026", img: "ab2c-home", featured: true,
 		line: "Une marque agricole dessinée au crayon, et le CRM qui gère ses demandes et ses devis.",
 		tags: ["TanStack Start", "Payload", "PostgreSQL"], link: "ab2c.pro" },
@@ -41,7 +44,7 @@ window.PROJECTS = [
 		tags: ["SwiftUI", "SQLite", "MCP"] },
 ];
 // Initials for the coloured project hexagons.
-const INI = { "horizon-planning": "HP", ab2c: "AB", comacademy: "CA", asba: "AD", kaast: "K", synqit: "SQ", "maison-du-print": "MP", soulbm: "SÉ", fournelles: "DF", "np-ebenisterie": "NP", careledger: "CL", arthur: "AS", oxid: "OS" };
+const INI = { "horizon-planning": "HP", ab2c: "AB", comacademy: "CA", asba: "AD", kaast: "K", synqit: "SQ", "maison-du-print": "MP", soulbm: "SÉ", fournelles: "DF", "np-ebenisterie": "NP", careledger: "CL", arthur: "AS", oxid: "OS", comptoria: "CO" };
 PROJECTS.forEach((p) => (p.ini = INI[p.slug]));
 window.projectUrl = (slug) => `/portfolio/${slug}`;
 // Dark or white text, whichever reads on a project's accent colour.

@@ -2,6 +2,35 @@
 // this file is now the source — edit copy here.
 // Horizon Planning: migration count, plans and signup status corrected against its repo (Nov 2026).
 window.DETAILS = {
+	"comptoria": {
+		"accent": "#ff5a2c",
+		"stack": ["TanStack Start", "React 19", "Tailwind v4", "PostgreSQL", "Drizzle", "Better Auth", "pg-boss", "Docker + Coolify"],
+		"cover": "comptoria-dashboard",
+		"gallery": ["comptoria-quote", "comptoria-devis", "comptoria-proposition", "comptoria-remises", "comptoria-leads"],
+		"role": "Conception & développement",
+		"period": "2026",
+		"tagline": "Le devis part ce soir. Pas la semaine pro.",
+		"summary": "Le logiciel commercial des vendeurs et loueurs de matériel TP : prospects, tournées, devis chiffrés à la marge près et proposition commerciale aux couleurs du concessionnaire. Un seul outil à la place des tableurs et de trois prototypes épars.",
+		"challenge": "Chiffrer une machine, c'est un tarif constructeur, des éditions, des options usine, des godets, du transport et des remises en cascade. Le commercial devait voir sa marge pendant qu'il tape, et personne ne devait brader dans le dos du responsable.",
+		"built": [
+			{ "title": "Le devis à la marge près", "body": "Tarif constructeur importé (Excel ou PDF), éditions et options, remises client et fournisseur en cascade, transport et crédit-bail : prix net, marge et prix de vente bougent à chaque clic." },
+			{ "title": "Des remises sous contrôle", "body": "Chaque commercial a ses plafonds. Au-delà, il demande avec un motif, et le responsable accorde ou refuse en un clic." },
+			{ "title": "La prospection", "body": "Les entreprises de TP d'un département, depuis l'annuaire public des entreprises et le BODACC : chiffre d'affaires, effectif, procédures en cours, puis les coordonnées complétées." },
+			{ "title": "Une marque par client", "body": "Chaque concessionnaire a son domaine, son logo et ses couleurs, jusqu'à la proposition PDF et aux e-mails." }
+		],
+		"layers": [
+			{ "label": "App", "value": "TanStack Start (React 19), Tailwind v4, installable" },
+			{ "label": "Serveur", "value": "Server functions, droits revérifiés à chaque appel" },
+			{ "label": "Tâches", "value": "pg-boss : PDF, imports de tarifs, e-mails" },
+			{ "label": "Données", "value": "PostgreSQL + Drizzle, montants en centimes" },
+			{ "label": "Hébergement", "value": "Docker et Coolify en France, sauvegarde chaque nuit" }
+		],
+		"metrics": [
+			{ "value": "3", "label": "profils : super, responsable, commercial" },
+			{ "value": "2", "label": "sources publiques pour la prospection" },
+			{ "value": "3", "label": "langues sur le site" }
+		]
+	},
 	"synqit": {
 		"accent": "#c6f432",
 		"link": "https://synqit.fr",

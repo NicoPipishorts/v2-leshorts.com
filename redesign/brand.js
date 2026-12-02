@@ -1,3 +1,4 @@
+// Not loaded by the site any more (it uses site.css/site.js/trace.js): kept as an input of scripts/build-cv, build-og and build-cards.
 // Draws the official logo into [data-logo] and the hexagon-cut portrait into [data-portrait], runs the menu
 // indicator, and sets up page transitions (page key, hidden-content flag). Loaded in <head>.
 // HEX and MARK are the official logo paths (218×218 box); scripts/build-cv.mjs reads them from here.
