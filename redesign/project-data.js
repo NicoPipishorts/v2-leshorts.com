@@ -134,7 +134,7 @@ window.DETAILS = {
 			"kaast-player"
 		],
 		"role": "Cofondateur & Lead Frontend Engineer",
-		"period": "2022 — aujourd’hui",
+		"period": "2024 — 2026",
 		"tagline": "Les médias internes, diffusés comme une plateforme premium.",
 		"summary": "Plateforme de communication média interne multi-tenant utilisée par 5 entreprises clientes et plus de 4 000 utilisateurs, avec un fort enjeu de qualité frontend, de navigation, de recherche et de cohérence UI malgré des besoins spécifiques selon les tenants.",
 		"challenge": "Une seule base de code, plusieurs marques : chaque tenant veut son look et ses parcours, tandis que le produit doit rester cohérent, rapide et maintenable par une équipe de deux.",
@@ -154,6 +154,10 @@ window.DETAILS = {
 			{
 				"title": "Livraison pilotée par le client",
 				"body": "Équipe Kanban de deux personnes, features livrées dans des périodes d’audit serrées, besoins des parties prenantes traduits en UX intuitive."
+			},
+			{
+				"title": "Application mobile",
+				"body": "Une application React Native a été développée en parallèle de la plateforme web. Elle n’a pas été publiée."
 			}
 		],
 		"layers": [

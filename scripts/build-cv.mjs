@@ -50,7 +50,7 @@ const CV = {
 			page: "Page",
 		},
 		summary:
-			"Frontend-led full-stack engineer with <b>20+ years of hands-on development</b> (coding since 2001) and <b>15+ years shipping production software</b> for clients and for my own products. I lead the frontend architecture of <b>Kaast</b>, a multi-tenant media platform used by <b>4,000+ people across 5 companies</b>, founded <b>Synqit</b>, and have delivered <b>11 web, mobile and back-office products end to end</b>. I work AI-first: agents are wired into my delivery stack and governed by guardrails I built, so I ship at the pace of a small team with the rigour of a larger one — while architecture, review and ownership stay firmly human.",
+			"Frontend-led full-stack engineer with <b>20+ years of hands-on development</b> (coding since 2001) and <b>15+ years shipping production software</b> for clients and for my own products. I led the frontend architecture of <b>Kaast</b>, a multi-tenant media platform used by <b>4,000+ people across 5 companies</b>, founded <b>Synqit</b>, and have delivered <b>11 web, mobile and back-office products end to end</b>. I work AI-first: agents are wired into my delivery stack and governed by guardrails I built, so I ship at the pace of a small team with the rigour of a larger one — while architecture, review and ownership stay firmly human.",
 		figures: [
 			["20+", "years of development"],
 			["4,000+", "users on Kaast"],
@@ -83,13 +83,14 @@ const CV = {
 			{
 				company: "Kaast",
 				role: "Co-Founder & Lead Frontend Engineer",
-				period: "2022 — present",
+				period: "2024 — 2026",
 				context: "Multi-tenant internal media platform — 5 client companies, 4,000+ users.",
 				points: [
 					"Led the frontend architecture of the multi-tenant React/TypeScript platform: page composition, navigation flows and the product's interaction model.",
 					"Built the shared component library that lets every tenant carry its own brand while the product stays one consistent, maintainable codebase.",
 					"Search and routing with TanStack Router and Meilisearch; state and cache with TanStack Query; video delivered through Cloudflare Stream.",
 					"Two-person Kanban team shipping customer-driven features inside tight audit windows, working directly with client stakeholders.",
+					"Also worked on a React Native mobile app, which was not released.",
 				],
 			},
 			{
@@ -107,7 +108,7 @@ const CV = {
 			{
 				company: "InterCloud",
 				role: "Frontend Developer",
-				period: "2021 — 2022",
+				period: "2023 — 2024",
 				context: "SaaS dashboard for network-deployment workflows — joined at proof of concept, shipped the customer-facing MVP and V1.",
 				points: [
 					"Built React interfaces that turned complex infrastructure operations into clear, maintainable product flows.",
@@ -181,7 +182,7 @@ const CV = {
 			page: "Page",
 		},
 		summary:
-			"Ingénieur full-stack à dominante frontend, avec <b>plus de 20 ans de développement</b> (je code depuis 2001) et <b>plus de 15 ans de logiciels livrés en production</b> pour des clients et pour mes propres produits. Je pilote l'architecture frontend de <b>Kaast</b>, plateforme média multi-tenant utilisée par <b>plus de 4 000 personnes dans 5 entreprises</b>, j'ai fondé <b>Synqit</b> et livré <b>11 produits web, mobiles et back-office de bout en bout</b>. Je travaille « AI-first » : des agents branchés sur ma chaîne de livraison et encadrés par des garde-fous que j'ai construits me permettent d'avancer au rythme d'une petite équipe avec la rigueur d'une grande — l'architecture, la revue et la responsabilité restant résolument humaines.",
+			"Ingénieur full-stack à dominante frontend, avec <b>plus de 20 ans de développement</b> (je code depuis 2001) et <b>plus de 15 ans de logiciels livrés en production</b> pour des clients et pour mes propres produits. J'ai piloté l'architecture frontend de <b>Kaast</b>, plateforme média multi-tenant utilisée par <b>plus de 4 000 personnes dans 5 entreprises</b>, j'ai fondé <b>Synqit</b> et livré <b>11 produits web, mobiles et back-office de bout en bout</b>. Je travaille « AI-first » : des agents branchés sur ma chaîne de livraison et encadrés par des garde-fous que j'ai construits me permettent d'avancer au rythme d'une petite équipe avec la rigueur d'une grande — l'architecture, la revue et la responsabilité restant résolument humaines.",
 		figures: [
 			["20+", "ans de développement"],
 			["4 000+", "utilisateurs sur Kaast"],
@@ -214,13 +215,14 @@ const CV = {
 			{
 				company: "Kaast",
 				role: "Cofondateur & Lead Frontend Engineer",
-				period: "2022 — aujourd'hui",
+				period: "2024 — 2026",
 				context: "Plateforme média interne multi-tenant — 5 entreprises clientes, plus de 4 000 utilisateurs.",
 				points: [
 					"Pilotage de l'architecture frontend de la plateforme multi-tenant React/TypeScript : composition des pages, navigation et modèle d'interaction.",
 					"Création de la librairie de composants partagée permettant à chaque tenant d'avoir sa marque tout en gardant une base de code unique, cohérente et maintenable.",
 					"Recherche et routing avec TanStack Router et Meilisearch ; state et cache avec TanStack Query ; vidéo diffusée via Cloudflare Stream.",
 					"Équipe Kanban de deux personnes livrant des fonctionnalités demandées par les clients dans des fenêtres d'audit serrées, en lien direct avec leurs équipes.",
+					"Travail aussi sur une application mobile React Native, non publiée.",
 				],
 			},
 			{
@@ -238,7 +240,7 @@ const CV = {
 			{
 				company: "InterCloud",
 				role: "Développeur Frontend",
-				period: "2021 — 2022",
+				period: "2023 — 2024",
 				context: "Dashboard SaaS de déploiement réseau — arrivé au stade de la preuve de concept, livraison du MVP puis de la V1 client.",
 				points: [
 					"Développement d'interfaces React transformant des opérations d'infrastructure complexes en parcours produit clairs et maintenables.",

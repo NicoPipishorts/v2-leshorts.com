@@ -18,7 +18,7 @@ window.PROJECTS = [
 	{ slug: "arthur", name: "Arthur Ski & Bike", cat: "site", kind: "Site & admin", year: "2026", img: "arthur-home",
 		line: "Le site d'un moniteur de ski et guide VTT des 3 Vallées, et l'admin sur mesure qui lui permet de tout modifier seul.",
 		tags: ["Next.js", "Sanity", "Tailwind"], link: "arthurskiandbike.com" },
-	{ slug: "kaast", name: "Kaast", cat: "produit", kind: "Produit · cofondateur", year: "2022 —", img: "kaast-player",
+	{ slug: "kaast", name: "Kaast", cat: "produit", kind: "Produit · cofondateur", year: "2024 — 2026", img: "kaast-player",
 		line: "Une plateforme média interne pour cinq entreprises clientes et plus de 4 000 utilisateurs.",
 		tags: ["React", "TanStack", "Meilisearch"], link: "kaa.st" },
 	{ slug: "synqit", name: "Synqit", cat: "produit", kind: "Produit · fondateur", year: "2024 —", img: "synqit-dashboard",

@@ -66,8 +66,8 @@ const HOBBIES_ABOUT = [
 const TIMELINE = [
 	["2024 — aujourd'hui", "Synqit, fondateur", "Des playlists d'événement partagées entre Spotify, Apple Music et d'autres, avec un seul lien."],
 	["2024 — aujourd'hui", "Sou des Écoles, président bénévole", "L'association qui finance les sorties des enfants de l'école du village, et l'outil qui la gère."],
-	["2022 — aujourd'hui", "Kaast, cofondateur et lead frontend", "Une plateforme média interne pour cinq entreprises clientes et plus de 4 000 utilisateurs."],
-	["2021 — 2022", "InterCloud, développeur frontend", "Un dashboard SaaS de déploiement réseau, de la preuve de concept à la V1 client. Formation O'Clock en parallèle."],
+	["2024 — 2026", "Kaast, cofondateur et lead frontend", "Une plateforme média interne pour cinq entreprises clientes et plus de 4 000 utilisateurs."],
+	["2023 — 2024", "InterCloud, développeur frontend", "Un dashboard SaaS de déploiement réseau, de la preuve de concept à la V1 client."],
 	["2010 — aujourd'hui", "leshorts.com, indépendant", "Com'Academy, ASBA Drums, Horizon Planning, AB2C, Domaine des Fournelles, La Maison du Print…"],
 	["Avant", "Apple, support technique et tests produit", "Là où a commencé le goût de la fiabilité et du dépannage serein."],
 ];
