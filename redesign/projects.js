@@ -18,14 +18,17 @@ window.PROJECTS = [
 	{ slug: "arthur", name: "Arthur Ski & Bike", cat: "site", kind: "Site & admin", year: "2026", img: "arthur-home",
 		line: "Le site d'un moniteur de ski et guide VTT des 3 Vallées, et l'admin sur mesure qui lui permet de tout modifier seul.",
 		tags: ["Next.js", "Sanity", "Tailwind"], link: "arthurskiandbike.com" },
+	{ slug: "clubatout", name: "Club’Atout", cat: "app", kind: "Application web", year: "2026", img: "clubatout-accueil",
+		line: "Le tableau de marque des concours de belote et de coinche, né au Sou des Écoles.",
+		tags: ["React", "TanStack Router", "PostgreSQL"], link: "clubatout.fr" },
 	{ slug: "kaast", name: "Kaast", cat: "produit", kind: "Produit · cofondateur", year: "2024 — 2026", img: "kaast-player",
 		line: "Une plateforme média interne pour cinq entreprises clientes et plus de 4 000 utilisateurs.",
 		tags: ["React", "TanStack", "Meilisearch"], link: "kaa.st" },
-	{ slug: "synqit", name: "Synqit", cat: "produit", kind: "Produit · fondateur", year: "2024 —", img: "synqit-dashboard",
+	{ slug: "synqit", name: "Synqit", cat: "produit", kind: "Produit · fondateur", year: "2025 —", img: "synqit-dashboard",
 		line: "Des playlists d'événement partagées sur cinq services de musique, sans compte pour les invités.",
 		tags: ["React", "Fastify", "Expo"], link: "synqit.fr" },
-	{ slug: "oxid", name: "Oxid Studio", cat: "site", kind: "Studio · associé", year: "2026", img: "oxid-hero",
-		line: "Un studio à trois associés, un créatif, un financier et moi au développement, et le site qui présente son offre.",
+	{ slug: "oxid", name: "Oxid Studio", cat: "site", kind: "Studio · mise en place", year: "2026", img: "oxid-hero",
+		line: "Un studio que j’ai aidé à monter, et le site qui présente son offre.",
 		tags: ["TanStack Start", "Tailwind", "PostHog"], link: "oxidstudio.fr" },
 	{ slug: "maison-du-print", name: "La Maison du Print", cat: "site", kind: "Site & CMS", year: "2026", img: "print-v1",
 		line: "Un atelier de sérigraphie, et quatre versions du design livrées côte à côte.",
@@ -44,7 +47,7 @@ window.PROJECTS = [
 		tags: ["SwiftUI", "SQLite", "MCP"] },
 ];
 // Initials for the coloured project hexagons.
-const INI = { "horizon-planning": "HP", ab2c: "AB", comacademy: "CA", asba: "AD", kaast: "K", synqit: "SQ", "maison-du-print": "MP", soulbm: "SÉ", fournelles: "DF", "np-ebenisterie": "NP", careledger: "CL", arthur: "AS", oxid: "OS", comptoria: "CO" };
+const INI = { "horizon-planning": "HP", ab2c: "AB", comacademy: "CA", asba: "AD", kaast: "K", synqit: "SQ", "maison-du-print": "MP", soulbm: "SÉ", fournelles: "DF", "np-ebenisterie": "NP", careledger: "CL", clubatout: "CA’", arthur: "AS", oxid: "OS", comptoria: "CO" };
 PROJECTS.forEach((p) => (p.ini = INI[p.slug]));
 window.projectUrl = (slug) => `/portfolio/${slug}`;
 // Dark or white text, whichever reads on a project's accent colour.

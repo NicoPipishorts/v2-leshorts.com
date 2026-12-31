@@ -10,7 +10,7 @@
     { "source": "/work", "destination": "/portfolio", "permanent": true },
     { "source": "/work/:slug", "destination": "/portfolio/:slug", "permanent": true },
     {
-      "source": "/:slug(kaast|horizon-planning|comacademy|asba|maison-du-print|np-ebenisterie|soulbm|ab2c|fournelles|careledger)",
+      "source": "/:slug(kaast|horizon-planning|comacademy|asba|maison-du-print|np-ebenisterie|soulbm|ab2c|fournelles|careledger|clubatout)",
       "destination": "/portfolio/:slug",
       "permanent": true
     }

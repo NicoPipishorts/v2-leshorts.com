@@ -864,6 +864,26 @@ window.DETAILS = {
 			}
 		]
 	},
+	"clubatout": {
+		"accent": "#c9402b",
+		"link": "https://www.clubatout.fr",
+		"stack": ["React 19", "TanStack Router", "TypeScript", "Vite", "Drizzle", "PostgreSQL", "Better Auth", "Vercel"],
+		"cover": "clubatout-accueil",
+		"gallery": ["clubatout-tirage", "clubatout-plan", "clubatout-scores", "clubatout-podium", "clubatout-m-suivi"],
+		"role": "Conception produit & développement",
+		"period": "2026",
+		"tagline": "Le concours de coinche, sans la feuille qui se perd.",
+		"summary": "Tableau de marque pour les concours de belote et de coinche, né au Sou des Écoles de La Bâtie-Montgascon. Inscriptions, tirages, scores et classement se gèrent dans le navigateur, même sans connexion.",
+		"challenge": "Un jour de concours, la salle est pleine et le réseau incertain : l’outil doit rester simple pour un bénévole et continuer de fonctionner hors ligne.",
+		"built": [
+			{ "title": "Tirages sans revanche", "body": "Les rencontres sont tirées à chaque partie sans remettre deux équipes face à face, avec une exemption tournante." },
+			{ "title": "Suivi sur téléphone", "body": "Un QR code permet aux joueurs de voir leur table et leurs scores, et de tenir la feuille de marque." },
+			{ "title": "Hors ligne", "body": "Le concours se gère sans serveur ni connexion internet." },
+			{ "title": "Impressions", "body": "Feuilles de marque, tables et classement prêts à imprimer." }
+		],
+		"layers": [],
+		"metrics": []
+	},
 	"oxid": {
 		"accent": "#12a597",
 		"link": "https://www.oxidstudio.fr",
@@ -889,10 +909,10 @@ window.DETAILS = {
 			"oxid-m-cards",
 			"oxid-m-portfolio"
 		],
-		"role": "Associé · développement",
+		"role": "Mise en place & développement",
 		"period": "Octobre 2026",
 		"tagline": "Du prompt au produit : finir ce que l'IA a commencé.",
-		"summary": "Oxid Studio réunit trois associés : un créatif, un financier, et moi au développement. Le studio s'adresse à ceux qui ont monté une app avec l'IA ou du no-code et doivent la rendre utilisable : sécurité, mise en ligne, design, branding. Son site déroule l'offre en quatre étapes, de l'usage privé au SaaS, montre les projets livrés et recueille les demandes.",
+		"summary": "Un projet de studio que j’ai aidé à monter avec deux associés, en m’occupant du développement. Le studio s'adresse à ceux qui ont monté une app avec l'IA ou du no-code et doivent la rendre utilisable : sécurité, mise en ligne, design, branding. Son site déroule l'offre en quatre étapes, de l'usage privé au SaaS, montre les projets livrés et recueille les demandes.",
 		"challenge": "Faire comprendre une offre plutôt abstraite par l'interaction — des cartes qui s'ouvrent, une sphère qui réagit au pointeur — sans rien céder sur la vitesse, l'accessibilité ou la vie privée des visiteurs.",
 		"built": [
 			{
@@ -931,7 +951,7 @@ window.DETAILS = {
 };
 
 // Portrait shots (phone screens, upright photos): shown in their own gallery row at their real ratio.
-window.TALL_SHOTS = new Set(["ab2c-m-documentation", "ab2c-m-expertise", "ab2c-m-home", "ab2c-m-produits", "ab2c-m-services", "arthur-m-activite", "arthur-m-home", "arthur-m-offre", "arthur-m-programme", "arthur-m-tarifs", "asba-m-artistes", "asba-m-custom", "asba-m-home", "asba-m-kits", "asba-m-manifeste", "asba-m-produit", "comacademy-m-accueil", "comacademy-m-dico", "comacademy-m-feed", "comacademy-m-jeu", "comacademy-m-secrets", "fournelles-m-boutique", "fournelles-m-domaine", "fournelles-m-fiche", "fournelles-m-home", "fournelles-m-vins", "horizon-phone-affectation", "horizon-phone-chantier", "horizon-phone-chantiers", "horizon-phone-planning", "horizon-phone-suivi", "np-m-contact", "np-m-home", "np-m-methode", "np-m-projet", "np-m-realisations", "oxid-m-cards", "oxid-m-features", "oxid-m-growth", "oxid-m-hero", "oxid-m-portfolio", "print-m-atelier", "print-m-devis", "print-m-galerie", "print-m-home", "print-m-services", "soulbm-m-events", "soulbm-m-finance", "soulbm-m-home", "soulbm-m-links", "soulbm-m-news", "synqit-phone-dashboard-dark", "synqit-phone-guest", "synqit-phone-guest-tracks-dark", "synqit-phone-share", "synqit-phone-transfer"]);
+window.TALL_SHOTS = new Set(["clubatout-m-suivi", "ab2c-m-documentation", "ab2c-m-expertise", "ab2c-m-home", "ab2c-m-produits", "ab2c-m-services", "arthur-m-activite", "arthur-m-home", "arthur-m-offre", "arthur-m-programme", "arthur-m-tarifs", "asba-m-artistes", "asba-m-custom", "asba-m-home", "asba-m-kits", "asba-m-manifeste", "asba-m-produit", "comacademy-m-accueil", "comacademy-m-dico", "comacademy-m-feed", "comacademy-m-jeu", "comacademy-m-secrets", "fournelles-m-boutique", "fournelles-m-domaine", "fournelles-m-fiche", "fournelles-m-home", "fournelles-m-vins", "horizon-phone-affectation", "horizon-phone-chantier", "horizon-phone-chantiers", "horizon-phone-planning", "horizon-phone-suivi", "np-m-contact", "np-m-home", "np-m-methode", "np-m-projet", "np-m-realisations", "oxid-m-cards", "oxid-m-features", "oxid-m-growth", "oxid-m-hero", "oxid-m-portfolio", "print-m-atelier", "print-m-devis", "print-m-galerie", "print-m-home", "print-m-services", "soulbm-m-events", "soulbm-m-finance", "soulbm-m-home", "soulbm-m-links", "soulbm-m-news", "synqit-phone-dashboard-dark", "synqit-phone-guest", "synqit-phone-guest-tracks-dark", "synqit-phone-share", "synqit-phone-transfer"]);
 
 // Dark screenshots get a light frame in the gallery (light ones a dark one).
 window.DARK_SHOTS = new Set(["ab2c-clients-dark", "asba-m-custom", "asba-m-kits", "asba-m-manifeste", "asba-m-produit", "fournelles-domaine", "fournelles-m-fiche", "fournelles-m-vins", "fournelles-vins", "np-m-home", "oxid-cards", "oxid-growth", "oxid-m-cards", "oxid-m-growth", "oxid-m-hero", "synqit-dashboard-dark", "synqit-phone-dashboard-dark", "synqit-phone-guest-tracks-dark", "synqit-transfer-dark"]);
@@ -977,6 +997,11 @@ window.CAPTIONS = {
 	"arthur-m-activite": ["Fiche sur mobile", "Titre, description et repères pratiques, lisibles sans zoomer."],
 	"arthur-m-programme": ["Programme", "Les prochains départs et leurs places ; un séjour mis en avant en rouge."],
 	"arthur-m-tarifs": ["Tarifs", "Matin, grand matin, après-midi, journée : des fourchettes claires."],
+	"clubatout-tirage": ["Le tirage", "Les rencontres de chaque partie, sans revanche."],
+	"clubatout-plan": ["Le plan de la salle", "Les tables numérotées et l’avancement de la saisie."],
+	"clubatout-scores": ["Les scores", "Une ligne par table, avec ce qui reste à saisir."],
+	"clubatout-podium": ["Le classement", "Le podium et le détail par partie."],
+	"clubatout-m-suivi": ["Sur le téléphone", "Les joueurs suivent leur table pendant le concours."],
 	"oxid-growth": ["Quatre étapes", "De l'usage privé au produit SaaS, une carte par étape."],
 	"oxid-cards": ["Ce qui manque", "Paiement, marque, montée en charge, sécurité : des cartes qui s'ouvrent au clic."],
 	"oxid-portfolio": ["Réalisations", "Les projets livrés, chacun avec sa page détaillée."],
