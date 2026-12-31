@@ -50,11 +50,11 @@ const CV = {
 			page: "Page",
 		},
 		summary:
-			"Frontend-led full-stack engineer with <b>20+ years of hands-on development</b> (coding since 2001) and <b>15+ years shipping production software</b> for clients and for my own products. I lead the frontend architecture of <b>Kaast</b>, a multi-tenant media platform used by <b>4,000+ people across 5 companies</b>, founded <b>Synqit</b>, and have delivered <b>11 web, mobile and back-office products end to end</b>. I work AI-first: agents are wired into my delivery stack and governed by guardrails I built, so I ship at the pace of a small team with the rigour of a larger one — while architecture, review and ownership stay firmly human.",
+			"Frontend-led full-stack engineer with <b>20+ years of hands-on development</b> (coding since 2001) and <b>15+ years shipping production software</b> for clients and for my own products. I led the frontend architecture of <b>Kaast</b>, a multi-tenant media platform used by <b>4,000+ people across 5 companies</b>, founded <b>Synqit</b>, and have delivered <b>12 web, mobile and back-office products end to end</b>. I work AI-first: agents are wired into my delivery stack and governed by guardrails I built, so I ship at the pace of a small team with the rigour of a larger one — while architecture, review and ownership stay firmly human.",
 		figures: [
 			["20+", "years of development"],
 			["4,000+", "users on Kaast"],
-			["11", "products shipped end to end"],
+			["12", "products shipped end to end"],
 			["2", "products founded"],
 			["FR / EN", "fully bilingual"],
 		],
@@ -69,7 +69,7 @@ const CV = {
 			{
 				company: "Synqit",
 				role: "Founder & Product Engineer",
-				period: "2024 — present",
+				period: "2025 — present",
 				context: "Collaborative event playlists and cross-service playlist sync (Spotify, Apple Music, TIDAL, YouTube Music, Deezer). synqit.fr",
 				points: [
 					"Designed and built the whole product: Fastify modular monolith with BullMQ workers, Prisma/PostgreSQL data model, React 19 web app, Expo iOS/Android app and a Mantine back office.",
@@ -83,31 +83,32 @@ const CV = {
 			{
 				company: "Kaast",
 				role: "Co-Founder & Lead Frontend Engineer",
-				period: "2022 — present",
+				period: "2024 — 2026",
 				context: "Multi-tenant internal media platform — 5 client companies, 4,000+ users.",
 				points: [
 					"Led the frontend architecture of the multi-tenant React/TypeScript platform: page composition, navigation flows and the product's interaction model.",
 					"Built the shared component library that lets every tenant carry its own brand while the product stays one consistent, maintainable codebase.",
 					"Search and routing with TanStack Router and Meilisearch; state and cache with TanStack Query; video delivered through Cloudflare Stream.",
 					"Two-person Kanban team shipping customer-driven features inside tight audit windows, working directly with client stakeholders.",
+					"Also worked on a React Native mobile app, which was not released.",
 				],
 			},
 			{
 				company: "leshorts.com — freelance",
 				role: "Freelance web & mobile developer",
 				period: "2010 — present",
-				context: "Web, mobile and back-office products for startups, SMEs and associations — from discovery and data modelling to deployment and yearly maintenance contracts.",
+				context: "Web, mobile and back-office products for startups, SMEs and associations — from discovery and data modelling to hardened hosting (Docker, Vercel, Cloudflare) and yearly maintenance.",
 				points: [
 					"<b>Com'Academy</b> — freemium iOS/Android learning app (Expo/React Native, Strapi 5): weekly-challenge engine, in-app purchases, ~30-page back office; in production across several graduate schools.",
 					"<b>Horizon Planning</b> — multi-tenant crew-planning SaaS for construction firms (React 19, Express 5, PostgreSQL 17): tenant isolation tested with pgTAP, RBAC with audit log, installable PWA.",
+					"<b>Club’Atout</b> — offline-capable tournament app for belote and coinche (React 19, PostgreSQL).",
 					"<b>ASBA Drums, Domaine des Fournelles, AB2C, La Maison du Print, NP Ébénisterie</b> — brand sites with catalogues, secure admins (Supabase Auth, Strapi, Sanity, Payload) and order or lead flows.",
-					"Security-hardened hosting and maintenance (Docker, UFW, Fail2ban, Vercel, Cloudflare) for long-running client platforms.",
 				],
 			},
 			{
 				company: "InterCloud",
 				role: "Frontend Developer",
-				period: "2021 — 2022",
+				period: "2023 — 2024",
 				context: "SaaS dashboard for network-deployment workflows — joined at proof of concept, shipped the customer-facing MVP and V1.",
 				points: [
 					"Built React interfaces that turned complex infrastructure operations into clear, maintainable product flows.",
@@ -157,6 +158,7 @@ const CV = {
 			["Domaine des Fournelles", "wine site + order flow"],
 			["La Maison du Print", "site + custom admin"],
 			["NP Ébénisterie", "furniture brand, Angular 20"],
+			["Club’Atout", "belote & coinche tournament app"],
 			["CareLedger", "native Mac/Linux app + MCP server"],
 		],
 		interests: "Paragliding, woodworking (my own furniture brand, NP Ébénisterie), skating, family expeditions.",
@@ -181,11 +183,11 @@ const CV = {
 			page: "Page",
 		},
 		summary:
-			"Ingénieur full-stack à dominante frontend, avec <b>plus de 20 ans de développement</b> (je code depuis 2001) et <b>plus de 15 ans de logiciels livrés en production</b> pour des clients et pour mes propres produits. Je pilote l'architecture frontend de <b>Kaast</b>, plateforme média multi-tenant utilisée par <b>plus de 4 000 personnes dans 5 entreprises</b>, j'ai fondé <b>Synqit</b> et livré <b>11 produits web, mobiles et back-office de bout en bout</b>. Je travaille « AI-first » : des agents branchés sur ma chaîne de livraison et encadrés par des garde-fous que j'ai construits me permettent d'avancer au rythme d'une petite équipe avec la rigueur d'une grande — l'architecture, la revue et la responsabilité restant résolument humaines.",
+			"Ingénieur full-stack à dominante frontend, avec <b>plus de 20 ans de développement</b> (je code depuis 2001) et <b>plus de 15 ans de logiciels livrés en production</b> pour des clients et pour mes propres produits. J'ai piloté l'architecture frontend de <b>Kaast</b>, plateforme média multi-tenant utilisée par <b>plus de 4 000 personnes dans 5 entreprises</b>, j'ai fondé <b>Synqit</b> et livré <b>12 produits web, mobiles et back-office de bout en bout</b>. Je travaille « AI-first » : des agents branchés sur ma chaîne de livraison et encadrés par des garde-fous que j'ai construits me permettent d'avancer au rythme d'une petite équipe avec la rigueur d'une grande — l'architecture, la revue et la responsabilité restant résolument humaines.",
 		figures: [
 			["20+", "ans de développement"],
 			["4 000+", "utilisateurs sur Kaast"],
-			["11", "produits livrés de bout en bout"],
+			["12", "produits livrés de bout en bout"],
 			["2", "produits fondés"],
 			["FR / EN", "bilingue"],
 		],
@@ -200,7 +202,7 @@ const CV = {
 			{
 				company: "Synqit",
 				role: "Fondateur & Product Engineer",
-				period: "2024 — aujourd'hui",
+				period: "2025 — aujourd'hui",
 				context: "Playlists collaboratives pour événements et synchronisation multi-services (Spotify, Apple Music, TIDAL, YouTube Music, Deezer). synqit.fr",
 				points: [
 					"Conception et développement de tout le produit : monolithe modulaire Fastify avec workers BullMQ, modèle de données Prisma/PostgreSQL, app web React 19, app Expo iOS/Android et back office Mantine.",
@@ -214,31 +216,32 @@ const CV = {
 			{
 				company: "Kaast",
 				role: "Cofondateur & Lead Frontend Engineer",
-				period: "2022 — aujourd'hui",
+				period: "2024 — 2026",
 				context: "Plateforme média interne multi-tenant — 5 entreprises clientes, plus de 4 000 utilisateurs.",
 				points: [
 					"Pilotage de l'architecture frontend de la plateforme multi-tenant React/TypeScript : composition des pages, navigation et modèle d'interaction.",
 					"Création de la librairie de composants partagée permettant à chaque tenant d'avoir sa marque tout en gardant une base de code unique, cohérente et maintenable.",
 					"Recherche et routing avec TanStack Router et Meilisearch ; state et cache avec TanStack Query ; vidéo diffusée via Cloudflare Stream.",
 					"Équipe Kanban de deux personnes livrant des fonctionnalités demandées par les clients dans des fenêtres d'audit serrées, en lien direct avec leurs équipes.",
+					"Travail aussi sur une application mobile React Native, non publiée.",
 				],
 			},
 			{
 				company: "leshorts.com — à mon compte",
 				role: "Développeur web & mobile freelance",
 				period: "2010 — aujourd'hui",
-				context: "Produits web, mobiles et back offices pour startups, PME et associations — de la découverte et la modélisation des données jusqu'au déploiement et aux contrats de maintenance annuels.",
+				context: "Produits web, mobiles et back offices pour startups, PME et associations — de la découverte et la modélisation des données jusqu'à l'hébergement sécurisé (Docker, Vercel, Cloudflare) et la maintenance annuelle.",
 				points: [
 					"<b>Com'Academy</b> — app freemium iOS/Android d'apprentissage (Expo/React Native, Strapi 5) : moteur de défis hebdomadaires, achats in-app, back office d'une trentaine de pages ; en production dans plusieurs écoles supérieures.",
 					"<b>Horizon Planning</b> — SaaS multi-tenant de planning d'équipes du BTP (React 19, Express 5, PostgreSQL 17) : isolation des tenants testée avec pgTAP, RBAC avec journal d'audit, PWA installable.",
+					"<b>Club’Atout</b> — gestion de concours de belote et coinche, utilisable hors ligne (React 19, PostgreSQL).",
 					"<b>ASBA Drums, Domaine des Fournelles, AB2C, La Maison du Print, NP Ébénisterie</b> — sites de marque avec catalogues, back offices sécurisés (Supabase Auth, Strapi, Sanity, Payload) et parcours de commande ou de prospects.",
-					"Hébergement durci et maintenance (Docker, UFW, Fail2ban, Vercel, Cloudflare) de plateformes clientes sur la durée.",
 				],
 			},
 			{
 				company: "InterCloud",
 				role: "Développeur Frontend",
-				period: "2021 — 2022",
+				period: "2023 — 2024",
 				context: "Dashboard SaaS de déploiement réseau — arrivé au stade de la preuve de concept, livraison du MVP puis de la V1 client.",
 				points: [
 					"Développement d'interfaces React transformant des opérations d'infrastructure complexes en parcours produit clairs et maintenables.",
@@ -288,6 +291,7 @@ const CV = {
 			["Domaine des Fournelles", "site viticole + commandes"],
 			["La Maison du Print", "site + back office sur mesure"],
 			["NP Ébénisterie", "marque de mobilier, Angular 20"],
+			["Club’Atout", "concours de belote et coinche"],
 			["CareLedger", "app Mac/Linux native + serveur MCP"],
 		],
 		interests: "Parapente, ébénisterie (ma propre marque de mobilier, NP Ébénisterie), skate, expéditions en famille.",
@@ -380,7 +384,7 @@ const html = (cv) => `<!doctype html>
 	.ai li::before { content: ""; position: absolute; left: 0; top: 1.6mm; width: 1.5mm; height: 1.7mm; background: var(--sail);
 		clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%); }
 
-	.job + .job { margin-top: 4mm; }
+	.job + .job { margin-top: 3mm; }
 	.job header { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
 	.job h3 { font: 750 10.4pt/1.2 Archivo, sans-serif; font-stretch: 112%; letter-spacing: -0.015em; }
 	.period { font: 400 6.8pt/1 "IBM Plex Mono", monospace; color: var(--soft); white-space: nowrap; }

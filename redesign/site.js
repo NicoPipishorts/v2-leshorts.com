@@ -13,7 +13,7 @@ const THEMES = {
 	coral: { bg: "#dc5c48", ln: "#111925", fg: "#111925" },
 	dusk: { bg: "#4b3238", ln: "#f0806c", fg: "#f6e6e1" },
 };
-const COLORS = { "horizon-planning": "#2f7d8c", ab2c: "#8a9a5b", comacademy: "#f2b632", asba: "#d7e83a", "maison-du-print": "#e0457b", fournelles: "#b3263e", soulbm: "#c2412d", arthur: "#1b73be", kaast: "#7c5cff", synqit: "#c6f432", oxid: "#ff7a45", "np-ebenisterie": "#a5784f", careledger: "#4f8cff" };
+const COLORS = { clubatout: "#c9402b", "horizon-planning": "#2f7d8c", ab2c: "#8a9a5b", comacademy: "#f2b632", asba: "#d7e83a", "maison-du-print": "#e0457b", fournelles: "#b3263e", soulbm: "#c2412d", arthur: "#1b73be", kaast: "#7c5cff", synqit: "#c6f432", oxid: "#ff7a45", "np-ebenisterie": "#a5784f", careledger: "#4f8cff" };
 COLORS.comptoria = "#ff5a2c";
 
 const SITE = "https://www.nicolaspisar.com";
@@ -64,11 +64,11 @@ const HOBBIES_ABOUT = [
 	["En famille", "Road trips, montagne et camping."],
 ];
 const TIMELINE = [
-	["2024 — aujourd'hui", "Synqit, fondateur", "Des playlists d'événement partagées entre Spotify, Apple Music et d'autres, avec un seul lien."],
+	["2025 — aujourd'hui", "Synqit, fondateur", "Des playlists d'événement partagées entre Spotify, Apple Music et d'autres, avec un seul lien."],
 	["2024 — aujourd'hui", "Sou des Écoles, président bénévole", "L'association qui finance les sorties des enfants de l'école du village, et l'outil qui la gère."],
-	["2022 — aujourd'hui", "Kaast, cofondateur et lead frontend", "Une plateforme média interne pour cinq entreprises clientes et plus de 4 000 utilisateurs."],
-	["2021 — 2022", "InterCloud, développeur frontend", "Un dashboard SaaS de déploiement réseau, de la preuve de concept à la V1 client. Formation O'Clock en parallèle."],
-	["2010 — aujourd'hui", "leshorts.com, indépendant", "Com'Academy, ASBA Drums, Horizon Planning, AB2C, Domaine des Fournelles, La Maison du Print…"],
+	["2024 — 2026", "Kaast, cofondateur et lead frontend", "Une plateforme média interne pour cinq entreprises clientes et plus de 4 000 utilisateurs."],
+	["2023 — 2024", "InterCloud, développeur frontend", "Un dashboard SaaS de déploiement réseau, de la preuve de concept à la V1 client."],
+	["2010 — aujourd'hui", "leshorts.com, indépendant", "Com'Academy, ASBA Drums, Horizon Planning, AB2C, Domaine des Fournelles, La Maison du Print, Club’Atout…"],
 	["Avant", "Apple, support technique et tests produit", "Là où a commencé le goût de la fiabilité et du dépannage serein."],
 ];
 const LESSONS = [
